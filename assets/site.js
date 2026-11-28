@@ -38,11 +38,19 @@ function liveSurfaces(record) {
   return record.liveUrl ? [record.liveUrl] : [];
 }
 
+const STRAND_CLASSES = {
+  "web-client": "strand-client",
+  products: "strand-product",
+  creative: "strand-creative",
+  "open-source": "strand-lab",
+  engineering: "strand-lab",
+};
+
 function card(record) {
-  const accent = record.category === "creative" ? "card-accent-gold" : record.category === "open-source" ? "card-accent-green" : "card-accent";
+  const strand = STRAND_CLASSES[record.category] || "";
   const source = publicRepositories(record)[0]?.url ? `<a class="text-link" href="${publicRepositories(record)[0].url}" target="_blank" rel="noopener noreferrer">Source ${icon}</a>` : "";
   const live = liveSurfaces(record)[0] ? `<a class="text-link" href="${liveSurfaces(record)[0]}" target="_blank" rel="noopener noreferrer">Live surface →</a>` : "";
-  return `<article class="card project-card ${accent}" data-category="${record.category}" data-slug="${record.slug}">
+  return `<article class="card project-card ${strand}" data-category="${record.category}" data-slug="${record.slug}">
     <div class="card-top"><span class="tag">${record.categoryLabel}</span><span class="status ${statusClass(record.status)}">${record.status}</span></div>
     <h3><a href="${record.sitePath}">${record.name}</a></h3>
     <p class="card-summary">${record.summary}</p>
