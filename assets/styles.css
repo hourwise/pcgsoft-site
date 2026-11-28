@@ -1,3 +1,5 @@
+/* Bricolage Grotesque (latin subset, variable 200-800), (c) 2022 The Bricolage Grotesque Project Authors,
+   SIL Open Font License 1.1: docs/third-party/bricolage-grotesque-OFL.txt */
 @font-face {
   font-family: "Bricolage Grotesque";
   src: url("/assets/fonts/bricolage-grotesque.woff2") format("woff2");
@@ -130,13 +132,13 @@ body.lab .eyebrow { color: var(--cyan); font: 500 0.73rem/1.2 var(--mono); lette
 
 .page-hero { padding: clamp(3.8rem, 8vw, 6.5rem) 0 clamp(3.2rem, 7vw, 5rem); border-bottom: 1px solid var(--line); }
 .page-hero-grid { display: grid; gap: 2rem; align-items: end; }
-.page-hero h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.5vw, 4.6rem); letter-spacing: -0.045em; line-height: 1.02; }
+.page-hero h1 { max-width: 15ch; font-size: clamp(2.4rem, 6.5vw, 4.6rem); letter-spacing: -0.02em; line-height: 1.02; }
 .page-hero .lead { max-width: 62ch; margin-top: 1.3rem; color: var(--body); font-size: clamp(1.07rem, 2vw, 1.25rem); }
 
 .section { padding: clamp(3.7rem, 8vw, 6.5rem) 0; }
 .section-tint { border-block: 1px solid var(--line); background: var(--band); }
 .section-head { display: grid; gap: 0.75rem; max-width: 45rem; margin-bottom: 2.1rem; }
-.section-head h2, .section-title { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -0.035em; line-height: 1.08; }
+.section-head h2, .section-title { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -0.015em; line-height: 1.08; }
 .section-head p:not(.eyebrow) { color: var(--body); }
 .section-intro { max-width: 70ch; margin-bottom: 2rem; color: var(--body); }
 .section-divider { height: 1px; margin: 0; border: 0; background: var(--line); }
@@ -220,7 +222,7 @@ body.lab .eyebrow { color: var(--cyan); font: 500 0.73rem/1.2 var(--mono); lette
 .breadcrumbs span::before { margin-right: 0.45rem; content: "/"; color: var(--muted-2); }
 
 .contact-panel { display: grid; gap: 1.6rem; padding: clamp(1.5rem, 4vw, 2.4rem); border: 1px solid var(--line-strong); border-radius: var(--radius-lg); background: var(--panel); }
-.contact-panel h2 { max-width: 14ch; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -0.04em; line-height: 1.05; }
+.contact-panel h2 { max-width: 14ch; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -0.02em; line-height: 1.05; }
 .contact-panel p { max-width: 50ch; margin-top: 0.9rem; color: var(--body); }
 .contact-list { display: grid; gap: 0.75rem; }
 .contact-list a { display: block; padding: 0.8rem 0; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
@@ -229,7 +231,7 @@ body.lab .eyebrow { color: var(--cyan); font: 500 0.73rem/1.2 var(--mono); lette
 
 /* Homepage (refresh stage 1) */
 .home-hero { display: grid; gap: clamp(2.5rem, 6vw, 3.5rem); align-items: center; padding: clamp(3.2rem, 9vw, 5.5rem) 0; }
-.home-hero h1 { max-width: 13ch; font-weight: 800; font-size: clamp(2.6rem, 5.2vw, 4.4rem); letter-spacing: -0.025em; line-height: 1.02; }
+.home-hero h1 { max-width: 13ch; font-weight: 800; font-size: clamp(2.6rem, 5.2vw, 4.4rem); letter-spacing: -0.01em; line-height: 1.02; }
 .home-lead { max-width: 34em; margin-top: 1.6rem; color: var(--body); font-size: clamp(1.1rem, 2vw, 1.19rem); line-height: 1.6; }
 .home-hero .button-row { margin-top: 2.1rem; }
 .home-note { margin-top: 2.1rem; color: var(--muted-2); font-size: 0.88rem; }
@@ -284,7 +286,7 @@ body.lab .eyebrow { color: var(--cyan); font: 500 0.73rem/1.2 var(--mono); lette
 .focus-pills li { padding: 0.4rem 0.9rem; border: 1px solid var(--line-strong); border-radius: 999px; color: #c9d6df; }
 
 .contact-band { background: var(--coral); border-radius: 24px; padding: clamp(2rem, 5vw, 4rem); color: var(--ink); display: grid; gap: 2rem; align-items: center; }
-.contact-band h2 { font-weight: 800; font-size: clamp(2rem, 3.6vw, 3rem); letter-spacing: -0.02em; line-height: 1.05; }
+.contact-band h2 { font-weight: 800; font-size: clamp(2rem, 3.6vw, 3rem); letter-spacing: -0.01em; line-height: 1.05; }
 .contact-band p { max-width: 32em; margin-top: 1rem; font-size: 1.13rem; line-height: 1.55; }
 .contact-band-actions { display: grid; gap: 0.65rem; justify-items: stretch; }
 .contact-band .band-email { display: inline-flex; justify-content: center; padding: 1rem 1.6rem; border-radius: 999px; background: var(--ink); color: var(--text); font-weight: 650; text-decoration: none; }
