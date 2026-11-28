@@ -11,7 +11,6 @@ This is a navigation aid generated from the public PCGsoft project registry. It 
 - [Products](https://pcgsoft.co.uk/products/): product and platform pages.
 - [Open source](https://pcgsoft.co.uk/open-source/): trustworthy AI runtime infrastructure.
 - [Web & Client Work](https://pcgsoft.co.uk/web-client-work/): studio-built websites and applications for real people, organisations and client-facing projects.
-- [Engineering notes](https://pcgsoft.co.uk/engineering/): future home for technical evidence; currently intentionally light.
 
 ## Featured projects
 

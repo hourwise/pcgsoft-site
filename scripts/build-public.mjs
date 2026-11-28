@@ -9,6 +9,7 @@ const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url))
 // else (docs, scripts, tests, workflows, generated sync data) stays internal.
 export const PUBLIC_FILES = [
   "404.html",
+  "_redirects",
   "data/projects.json",
   "index.html",
   "llms.txt",
@@ -18,7 +19,6 @@ export const PUBLIC_FILES = [
 export const PUBLIC_DIRECTORIES = [
   "assets",
   "creative",
-  "engineering",
   "open-source",
   "products",
   "projects",

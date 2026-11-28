@@ -27,6 +27,14 @@ test("public build contains the required public artefacts", () => {
   assert.deepEqual(registry, JSON.parse(fs.readFileSync(path.join(root, "data/projects.json"), "utf8")));
 });
 
+test("engineering redirects to the lab and is no longer published", () => {
+  const { outDir } = built();
+  const redirects = path.join(outDir, "_redirects");
+  assert.ok(fs.existsSync(redirects), "_redirects should be public");
+  assert.ok(fs.readFileSync(redirects, "utf8").includes("/engineering/ /open-source/ 301"), "_redirects should send /engineering/ to the lab");
+  assert.equal(fs.existsSync(path.join(outDir, "engineering")), false, "public/engineering/ must not exist");
+});
+
 test("every sitemap route resolves inside the public build", () => {
   const { outDir, result } = built();
   const routes = sitemapRoutes(outDir);
@@ -48,13 +56,13 @@ test("internal repository paths are absent from the public build", () => {
 
 test("generated sync artefacts in the repository never reach the public build", () => {
   const fakeRoot = tempDir("root");
-  for (const file of ["404.html", "index.html", "llms.txt", "robots.txt", "data/projects.json", "assets/site.js",
+  for (const file of ["404.html", "_redirects", "index.html", "llms.txt", "robots.txt", "data/projects.json", "assets/site.js",
     "data/generated/portfolio-sync-report.json", "docs/portfolio-sync/portfolio-sync-report.md"]) {
     fs.mkdirSync(path.dirname(path.join(fakeRoot, file)), { recursive: true });
     fs.writeFileSync(path.join(fakeRoot, file), file.endsWith(".json") ? "[]" : "<title>x</title>");
   }
   fs.writeFileSync(path.join(fakeRoot, "sitemap.xml"), '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://pcgsoft.co.uk/</loc></url></urlset>');
-  for (const directory of ["creative", "engineering", "open-source", "products", "projects", "web-client-work"]) fs.mkdirSync(path.join(fakeRoot, directory));
+  for (const directory of ["creative", "open-source", "products", "projects", "web-client-work"]) fs.mkdirSync(path.join(fakeRoot, directory));
   const outDir = path.join(tempDir("fake-out"), "public");
   buildPublic({ root: fakeRoot, outDir });
   assert.equal(fs.existsSync(path.join(outDir, "data/generated")), false);
