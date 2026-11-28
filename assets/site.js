@@ -49,7 +49,7 @@ const STRAND_CLASSES = {
 function card(record) {
   const strand = STRAND_CLASSES[record.category] || "";
   const source = publicRepositories(record)[0]?.url ? `<a class="text-link" href="${publicRepositories(record)[0].url}" target="_blank" rel="noopener noreferrer">Source ${icon}</a>` : "";
-  const live = liveSurfaces(record)[0] ? `<a class="text-link" href="${liveSurfaces(record)[0]}" target="_blank" rel="noopener noreferrer">Live surface →</a>` : "";
+  const live = liveSurfaces(record)[0] ? `<a class="text-link" href="${liveSurfaces(record)[0]}" target="_blank" rel="noopener noreferrer">Visit the site →</a>` : "";
   return `<article class="card project-card ${strand}" data-category="${record.category}" data-slug="${record.slug}">
     <div class="card-top"><span class="tag">${record.categoryLabel}</span><span class="status ${statusClass(record.status)}">${record.status}</span></div>
     <h3><a href="${record.sitePath}">${record.name}</a></h3>
@@ -65,7 +65,7 @@ async function loadRegistry() {
     if (!response.ok) throw new Error(`Registry request failed: ${response.status}`);
     return await response.json();
   } catch (error) {
-    document.querySelectorAll("[data-registry-error]").forEach((node) => { node.hidden = false; node.textContent = "The project registry could not be loaded. The static page content remains available."; });
+    document.querySelectorAll("[data-registry-error]").forEach((node) => { node.hidden = false; node.textContent = "The project list didn’t load, so this page is showing the text that came with it."; });
     return [];
   }
 }
@@ -78,7 +78,7 @@ function renderGrid(records) {
     const ordered = featured ? [...selected].sort((a, b) => (a.featuredRank ?? 99) - (b.featuredRank ?? 99)) : selected;
     const limit = Number(grid.dataset.limit || 0);
     grid.innerHTML = (limit ? ordered.slice(0, limit) : ordered).map(card).join("");
-    if (!selected.length) grid.innerHTML = `<p class="empty-state">No public project is listed in this view yet.</p>`;
+    if (!selected.length) grid.innerHTML = `<p class="empty-state">Nothing to show in this view yet.</p>`;
   });
 }
 
@@ -90,7 +90,7 @@ function setupFilters(records) {
     buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.filter === category)));
     grid.innerHTML = records.filter((record) => category === "all" || record.category === category).map(card).join("");
     const count = document.querySelector("[data-filter-count]");
-    if (count) count.textContent = `${records.filter((record) => category === "all" || record.category === category).length} projects shown`;
+    if (count) count.textContent = `${records.filter((record) => category === "all" || record.category === category).length} projects`;
   };
   buttons.forEach((button) => button.addEventListener("click", () => update(button.dataset.filter)));
   update("all");
@@ -107,6 +107,8 @@ function fillRegistryStats(records) {
   document.querySelectorAll("[data-registry-count]").forEach((node) => { node.textContent = String(records.length); });
   document.querySelectorAll("[data-public-source-count]").forEach((node) => { node.textContent = String(records.filter((record) => publicRepositories(record).length).length); });
   document.querySelectorAll("[data-live-count]").forEach((node) => { node.textContent = String(records.filter((record) => liveSurfaces(record).length).length); });
+  const latest = records.map((record) => record.lastReviewed).filter((value) => /^\d{4}-\d{2}-\d{2}$/.test(value || "")).sort().pop();
+  if (latest) document.querySelectorAll("[data-latest-review]").forEach((node) => { node.textContent = new Date(`${latest}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }); });
 }
 
 setMenu();
