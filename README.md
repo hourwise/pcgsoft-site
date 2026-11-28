@@ -22,5 +22,5 @@ The project registry lives in `data/projects.json`. Project cards and related-pr
 links are rendered from that registry by `assets/site.js`; detail pages keep their
 core explanations in HTML so they remain useful without JavaScript.
 
-The site is currently being prepared on the local-only branch
-`codex/pcgsoft-aeo-hub`. No deployment is part of this change.
+The site is deployed to Cloudflare Pages from the generated `public/` artefact and served at
+`https://pcgsoft.co.uk/`.

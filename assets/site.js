@@ -23,7 +23,7 @@ function statusClass(status) {
   const value = status.toLowerCase();
   if (value.includes("live")) return "status-live";
   if (value.includes("active") || value.includes("production")) return "status-active";
-  if (value.includes("early") || value.includes("research") || value.includes("provisional")) return "status-research";
+  if (/\bearly\b/.test(value) || value.includes("research") || value.includes("provisional")) return "status-research";
   if (value.includes("prototype") || value.includes("construction") || value.includes("development") || value.includes("mvp")) return "status-development";
   return "status-neutral";
 }

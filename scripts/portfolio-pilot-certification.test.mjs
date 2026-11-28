@@ -9,7 +9,11 @@ import { stableJson } from "./portfolio-sync-lib.mjs";
 import { buildSyncOutputs, gitBlobSha, manifestSourcesFromFixture } from "./portfolio-reconcile.mjs";
 
 const registryFile = path.resolve("data/projects.json");
-const loadRegistry = () => JSON.parse(fs.readFileSync(registryFile, "utf8"));
+// Pinned pilot manifests are certified against the registry as it stood when they were frozen
+// (pcgsoft-site c088c8d), not the live record, which moves as approved proposals are applied.
+// registryFile stays the live file for the never-mutates-the-registry checks.
+const registryBaselineFile = path.resolve("tests/fixtures/portfolio-sync/registry-pilot-baseline.json");
+const loadRegistry = () => JSON.parse(fs.readFileSync(registryBaselineFile, "utf8"));
 const pilots = (name) => JSON.parse(fs.readFileSync(path.resolve("tests/fixtures/portfolio-sync/pilots", name), "utf8")).manifests;
 const V1 = pilots("v1-pilot-manifests.json");
 const V2 = pilots("v2-pilot-manifests.json");

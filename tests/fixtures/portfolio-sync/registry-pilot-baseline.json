@@ -1,0 +1,1596 @@
+[
+  {
+    "slug": "hourwise-eu",
+    "name": "HourWise EU",
+    "shortName": "HourWise EU",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Active development",
+    "summary": "A driver-hours and working-time companion for UK and EU professional drivers, with shift tracking, break awareness and compliance-focused alerts.",
+    "description": "HourWise EU is a driver-hours and working-time companion for UK and EU professional drivers. The public product surface is the authoritative place for current availability; the older public repository is not linked here as the current source has not been confirmed.",
+    "sitePath": "/products/hourwise-eu/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/hourwise-eu/",
+    "githubUrl": null,
+    "liveUrl": "https://www.hourwiseeu.co.uk",
+    "documentationUrl": null,
+    "licence": null,
+    "openSource": false,
+    "technologies": [],
+    "relatedProjects": [
+      "hourwise-fleet",
+      "atlas-ai"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "featuredRank": 99,
+    "evidenceLinks": [
+      {
+        "label": "Visit the product",
+        "url": "https://www.hourwiseeu.co.uk",
+        "note": "Public product surface"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [
+      "https://www.hourwiseeu.co.uk"
+    ],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "unknown"
+  },
+  {
+    "slug": "hourwise-fleet",
+    "name": "HourWise Fleet Portal",
+    "shortName": "Fleet Portal",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Active development",
+    "summary": "A fleet operations and compliance platform covering tachograph review, maintenance, driver records, incidents, payroll support, messaging and reporting.",
+    "description": "HourWise Fleet Portal is the fleet-facing companion to the HourWise transport work. Its public repository documents authenticated dashboards, tachograph workflows, driver and vehicle operations, rota planning, messaging and ongoing security work.",
+    "sitePath": "/products/hourwise-fleet/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/hourwise-fleet/",
+    "githubUrl": "https://github.com/hourwise/HourWiseEU_Fleet_Portal",
+    "liveUrl": "https://hour-wise-eu-fleet-portal.vercel.app",
+    "documentationUrl": "https://github.com/hourwise/HourWiseEU_Fleet_Portal/tree/main/docs",
+    "licence": null,
+    "openSource": false,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Supabase",
+      "Vitest"
+    ],
+    "relatedProjects": [
+      "hourwise-eu",
+      "atlas-ai",
+      "reticle"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "featuredRank": 99,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/HourWiseEU_Fleet_Portal",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read project documentation",
+        "url": "https://github.com/hourwise/HourWiseEU_Fleet_Portal/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Open the current demo",
+        "url": "https://hour-wise-eu-fleet-portal.vercel.app",
+        "note": "Repository homepage metadata"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [
+      "https://hour-wise-eu-fleet-portal.vercel.app"
+    ],
+    "repositories": [
+      {
+        "name": "HourWiseEU_Fleet_Portal",
+        "url": "https://github.com/hourwise/HourWiseEU_Fleet_Portal",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/HourWiseEU_Fleet_Portal/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "atlas-ai",
+    "name": "Atlas AI",
+    "shortName": "Atlas AI",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "In development",
+    "summary": "An intended operational assistant for querying information, surfacing risks and understanding procedures across the HourWise ecosystem.",
+    "description": "Atlas AI is a planned operational assistant connected to the HourWise ecosystem. The current public description is intentionally narrow: it is an in-development direction, not a claim that a public assistant or production API is available.",
+    "sitePath": "/products/atlas-ai/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/atlas-ai/",
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "openSource": false,
+    "technologies": [],
+    "relatedProjects": [
+      "hourwise-eu",
+      "hourwise-fleet",
+      "ananke"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "none"
+  },
+  {
+    "slug": "reticle",
+    "name": "Reticle Systems",
+    "shortName": "Reticle",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Active development — deterministic planning core implemented",
+    "summary": "A deterministic planning core that turns an incomplete software idea into a canonical ProjectSpec and build-ready artifacts.",
+    "description": "Reticle Systems is becoming a deterministic software project definition and planning system. Its public Phoenix branch documents a versioned ProjectSpec, deterministic questions and technology rules, readiness and conflict checks, and a compiler for build-ready outputs; MCP/WebMCP, cloud persistence and richer integrations remain later work.",
+    "sitePath": "/products/reticle/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/reticle/",
+    "githubUrl": "https://github.com/hourwise/Reticle-systems",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Reticle-systems/tree/main/docs",
+    "licence": null,
+    "openSource": false,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Firebase",
+      "Tailwind CSS"
+    ],
+    "relatedProjects": [
+      "plain-speak"
+    ],
+    "lastReviewed": "2026-09-02",
+    "featured": true,
+    "featuredRank": 99,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Reticle-systems",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read project documentation",
+        "url": "https://github.com/hourwise/Reticle-systems/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect Phoenix ProjectSpec evidence",
+        "url": "https://github.com/hourwise/Reticle-systems/blob/5060f86bb4c0371edd992f9c51209dd964fc3e68/docs/PROJECTSPEC.md",
+        "note": "Public Phoenix branch documentation"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Reticle-systems",
+        "url": "https://github.com/hourwise/Reticle-systems",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Reticle-systems/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "relief",
+    "name": "Relief",
+    "shortName": "Relief",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Early development",
+    "summary": "A privacy- and accessibility-aware public toilet finder designed to help people locate suitable facilities with confidence.",
+    "description": "Relief is a React Native and Expo mobile prototype for finding safe, clean and suitable toilet facilities. Its public README is explicit that important backend, map, authentication, moderation and premium flows still need end-to-end verification.",
+    "sitePath": "/products/relief/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/relief/",
+    "githubUrl": "https://github.com/hourwise/Relief",
+    "liveUrl": "https://findrelief.co.uk",
+    "documentationUrl": "https://github.com/hourwise/Relief/tree/main/docs",
+    "licence": "MIT (mobile repository)",
+    "openSource": true,
+    "technologies": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Supabase"
+    ],
+    "relatedProjects": [
+      "plain-speak"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "evidenceLinks": [
+      {
+        "label": "View mobile source",
+        "url": "https://github.com/hourwise/Relief",
+        "note": "Public repository"
+      },
+      {
+        "label": "View the public companion site source",
+        "url": "https://github.com/hourwise/Relief-WebApp",
+        "note": "Public repository"
+      },
+      {
+        "label": "Visit the public site",
+        "url": "https://findrelief.co.uk",
+        "note": "Cloudflare Pages project domain"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [
+      "https://findrelief.co.uk"
+    ],
+    "repositories": [
+      {
+        "name": "Relief",
+        "url": "https://github.com/hourwise/Relief",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": "MIT (mobile repository)"
+      },
+      {
+        "name": "Relief-WebApp",
+        "url": "https://github.com/hourwise/Relief-WebApp",
+        "visibility": "public",
+        "role": "web-app",
+        "label": "Public companion website source",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Relief/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "mixed"
+  },
+  {
+    "slug": "whilom",
+    "name": "Whilom",
+    "shortName": "Whilom",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Web MVP / active development",
+    "summary": "A UK heritage discovery, research and travel platform connecting places to people, stories, objects and journeys.",
+    "description": "Whilom combines a web knowledge platform and a location-aware mobile companion around one heritage graph. Its public repository describes the shared domain, database contract, governed ingestion design and a working web MVP; no public live URL is currently recorded.",
+    "sitePath": "/products/whilom/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/whilom/",
+    "githubUrl": "https://github.com/hourwise/Whilom",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Whilom/tree/main/docs",
+    "licence": null,
+    "openSource": false,
+    "technologies": [
+      "Next.js",
+      "Expo",
+      "React Native",
+      "Supabase",
+      "TypeScript"
+    ],
+    "relatedProjects": [
+      "the-trace-manifest",
+      "plain-speak"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "featuredRank": 3,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Whilom",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read architecture and design notes",
+        "url": "https://github.com/hourwise/Whilom/tree/main/docs",
+        "note": "Verified docs directory"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Whilom",
+        "url": "https://github.com/hourwise/Whilom",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Whilom/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "the-trace-manifest",
+    "name": "The Trace Manifest",
+    "shortName": "TRACE",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Live public surface — controlled rollout",
+    "summary": "A source-grounded AI intelligence and knowledge platform covering agents, MCP, automation, governance and practical AI development.",
+    "description": "The Trace Manifest is an evidence-governed AI intelligence platform. Its public evidence and knowledge surface is live, while governed editorial capabilities, Ask/AI features, provider configuration and activation controls remain subject to review and controlled rollout.",
+    "sitePath": "/products/the-trace-manifest/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/the-trace-manifest/",
+    "githubUrl": "https://github.com/hourwise/The-Trace-Manifest",
+    "liveUrl": "https://www.thetracemanifest.com",
+    "documentationUrl": "https://github.com/hourwise/The-Trace-Manifest/tree/main/docs",
+    "licence": null,
+    "openSource": true,
+    "technologies": [
+      "Astro",
+      "Cloudflare Pages",
+      "Cloudflare Workers",
+      "D1",
+      "TypeScript"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "mnemosyne",
+      "horae",
+      "trace-capture"
+    ],
+    "lastReviewed": "2026-09-21",
+    "featured": true,
+    "featuredRank": 1,
+    "evidenceLinks": [
+      {
+        "label": "Visit the live platform",
+        "url": "https://www.thetracemanifest.com",
+        "note": "Public product surface"
+      },
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/The-Trace-Manifest",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read project documentation",
+        "url": "https://github.com/hourwise/The-Trace-Manifest/tree/main/docs",
+        "note": "Verified docs directory"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [
+      "https://www.thetracemanifest.com"
+    ],
+    "repositories": [
+      {
+        "name": "The-Trace-Manifest",
+        "url": "https://github.com/hourwise/The-Trace-Manifest",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/The-Trace-Manifest/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "fates",
+    "name": "The Fates",
+    "shortName": "Fates",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Provisional integration",
+    "summary": "An umbrella architecture for composing capability discovery, memory, orchestration, contracts and governed execution without treating discovery as authority.",
+    "description": "The Fates is the umbrella name for a set of cooperating runtime projects. The public integration repository records exact compatibility checkpoints and explicitly describes the current Stage-A slice as inspection-only and provisional.",
+    "sitePath": "/open-source/fates/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/fates/",
+    "githubUrl": "https://github.com/hourwise/Project-Fates-Integration",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Fates-Integration/tree/main/docs",
+    "licence": null,
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "JavaScript",
+      "JSON contracts"
+    ],
+    "relatedProjects": [
+      "fates-integration",
+      "ananke",
+      "mnemosyne",
+      "horae",
+      "runtime-contracts",
+      "moirae-console",
+      "moirae-code"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "featuredRank": 2,
+    "evidenceLinks": [
+      {
+        "label": "View the integration repository",
+        "url": "https://github.com/hourwise/Project-Fates-Integration",
+        "note": "Public control repository"
+      },
+      {
+        "label": "Read integration documentation",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect the compatibility lock",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/blob/main/fates-lock.json",
+        "note": "Verified file"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Fates-Integration",
+        "url": "https://github.com/hourwise/Project-Fates-Integration",
+        "visibility": "public",
+        "role": "integration",
+        "label": "Fates integration and evidence repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "ananke",
+    "name": "Project Ananke",
+    "shortName": "Ananke",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Active development",
+    "summary": "A governance runtime between agents and tools, enforcing policy, approval, auditability and recoverable outcomes.",
+    "description": "Ananke governs execution rather than discovering tools. Its public README describes typed outcome envelopes, policy and approval boundaries, audit records and recoverable failures for MCP-compatible and other execution transports.",
+    "sitePath": "/open-source/ananke/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/ananke/",
+    "githubUrl": "https://github.com/hourwise/Project-Ananke",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Ananke/tree/main/docs",
+    "licence": "MIT",
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "MCP",
+      "Vitest"
+    ],
+    "relatedProjects": [
+      "fates",
+      "runtime-contracts",
+      "moirae-console",
+      "mnemosyne",
+      "horae"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "featuredRank": 4,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Project-Ananke",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read architecture and design notes",
+        "url": "https://github.com/hourwise/Project-Ananke/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Read the security policy",
+        "url": "https://github.com/hourwise/Project-Ananke/blob/main/SECURITY.md",
+        "note": "Verified file"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Ananke",
+        "url": "https://github.com/hourwise/Project-Ananke",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": "MIT"
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Ananke/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "mnemosyne",
+    "name": "Project Mnemosyne",
+    "shortName": "Mnemosyne",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Active development",
+    "summary": "A governed memory and context runtime for AI agents, with project memory, provenance, reliability and conflict handling.",
+    "description": "Mnemosyne maintains a project memory called The Almanac. Its public README describes storage, onboarding, reliability scoring, retrieval, decay, structured conflict detection and a transport-neutral tool surface, while keeping untrusted source text separate from runtime instruction.",
+    "sitePath": "/open-source/mnemosyne/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/mnemosyne/",
+    "githubUrl": "https://github.com/hourwise/Project-Mnemosyne",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Mnemosyne/tree/main/docs",
+    "licence": null,
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "SQLite",
+      "MCP",
+      "Vitest"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "horae",
+      "moirae-code"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Project-Mnemosyne",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read documentation",
+        "url": "https://github.com/hourwise/Project-Mnemosyne/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect the test suite",
+        "url": "https://github.com/hourwise/Project-Mnemosyne/tree/main/tests",
+        "note": "Verified tests directory"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Mnemosyne",
+        "url": "https://github.com/hourwise/Project-Mnemosyne",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Mnemosyne/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "horae",
+    "name": "Project Horae",
+    "shortName": "Horae",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Active development",
+    "summary": "A composition and supervision runtime for discovery, admission, capability reduction, lifecycle supervision and session identity.",
+    "description": "Horae owns discovery and composition concerns in The Fates. Its public README is explicit that discovery, compatibility and health do not grant action authority; Ananke remains the action-policy and execution authority, while Mnemosyne remains the memory and provenance authority.",
+    "sitePath": "/open-source/horae/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/horae/",
+    "githubUrl": "https://github.com/hourwise/Project-Horae",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Horae/tree/main/docs",
+    "licence": null,
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "MCP",
+      "Vitest"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "mnemosyne",
+      "runtime-contracts"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Project-Horae",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read documentation",
+        "url": "https://github.com/hourwise/Project-Horae/tree/main/docs",
+        "note": "Verified docs directory"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Horae",
+        "url": "https://github.com/hourwise/Project-Horae",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Horae/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "runtime-contracts",
+    "name": "Runtime Contracts / Project Adrasteia",
+    "shortName": "Runtime Contracts",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Core package",
+    "summary": "Contracts and structural validation for runtime identity, registration, capabilities, compatibility and the Fates Runtime Protocol.",
+    "description": "Project Adrasteia is the public identity for the runtime-contracts package. It defines shared vocabulary, schemas and compatibility helpers; it does not implement policy, orchestration, memory, transport adapters or execution authority.",
+    "sitePath": "/open-source/runtime-contracts/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/runtime-contracts/",
+    "githubUrl": "https://github.com/hourwise/Project-Adrasteia",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Adrasteia/tree/main/docs",
+    "licence": "MIT",
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "Zod",
+      "JSON schemas"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "mnemosyne",
+      "horae",
+      "moirae-code",
+      "moirae-console"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": true,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Project-Adrasteia",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read contract documentation",
+        "url": "https://github.com/hourwise/Project-Adrasteia/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect the validation tests",
+        "url": "https://github.com/hourwise/Project-Adrasteia/tree/main/tests",
+        "note": "Verified tests directory"
+      }
+    ],
+    "alternateNames": [
+      "Project Adrasteia",
+      "Runtime Contracts"
+    ],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Adrasteia",
+        "url": "https://github.com/hourwise/Project-Adrasteia",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Project Adrasteia / runtime-contracts source",
+        "licence": "MIT"
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Adrasteia/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "moirae-console",
+    "name": "Moirae Console",
+    "shortName": "Console",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Completed hackathon reference implementation",
+    "summary": "A completed WebMCP hackathon reference implementation showing governed capability discovery, authority, approval and execution boundaries.",
+    "description": "Moirae Console is the human- and agent-facing demonstration of governed WebMCP capability use. WebMCP exposes and discovers capability, The Fates determines authority, Ananke returns ALLOW, REQUIRES_APPROVAL or DENY, and sensitive actions require an independent human approval transition before execution; the wider Fates governance system is not represented as production-complete.",
+    "sitePath": "/open-source/moirae-console/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/moirae-console/",
+    "githubUrl": "https://github.com/hourwise/Moirae-Console",
+    "liveUrl": "https://moirae-console-production.up.railway.app",
+    "documentationUrl": "https://github.com/hourwise/Moirae-Console/tree/main/docs",
+    "licence": "Apache-2.0",
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "Vite",
+      "WebMCP",
+      "MCP"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "runtime-contracts",
+      "moirae-code",
+      "fates-integration"
+    ],
+    "lastReviewed": "2026-09-02",
+    "featured": true,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Moirae-Console",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read console documentation",
+        "url": "https://github.com/hourwise/Moirae-Console/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Read the security policy",
+        "url": "https://github.com/hourwise/Moirae-Console/blob/main/SECURITY.md",
+        "note": "Verified file"
+      },
+      {
+        "label": "View Devpost entry",
+        "url": "https://devpost.com/software/moirae-console",
+        "note": "Published WebMCP Challenge submission"
+      },
+      {
+        "label": "Watch demo on YouTube",
+        "url": "https://www.youtube.com/watch?v=N1TLGIohgCY",
+        "note": "Public project demo"
+      },
+      {
+        "label": "Open live demo",
+        "url": "https://moirae-console-production.up.railway.app",
+        "note": "Public Railway deployment"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [
+      "https://moirae-console-production.up.railway.app"
+    ],
+    "repositories": [
+      {
+        "name": "Moirae-Console",
+        "url": "https://github.com/hourwise/Moirae-Console",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": "Apache-2.0"
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Moirae-Console/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "moirae-code",
+    "name": "Moirae Code",
+    "shortName": "Moirae Code",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Early construction / inspection-only",
+    "summary": "A model-agnostic coding environment direction combining governed execution, persistent memory and model choice.",
+    "description": "Moirae Code is an early Fates host. Its public README describes Stage-A adoption of Project Adrasteia, host inspection and proposal capture; it explicitly does not yet execute through Ananke, retrieve Mnemosyne context or start Horae sessions.",
+    "sitePath": "/open-source/moirae-code/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/moirae-code/",
+    "githubUrl": "https://github.com/hourwise/Project-Moirae-Code",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Project-Moirae-Code/tree/main/docs",
+    "licence": null,
+    "openSource": true,
+    "technologies": [
+      "TypeScript",
+      "MCP",
+      "Vitest"
+    ],
+    "relatedProjects": [
+      "fates",
+      "ananke",
+      "mnemosyne",
+      "horae",
+      "runtime-contracts"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "evidenceLinks": [
+      {
+        "label": "View source repository",
+        "url": "https://github.com/hourwise/Project-Moirae-Code",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read integration documentation",
+        "url": "https://github.com/hourwise/Project-Moirae-Code/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect the test suite",
+        "url": "https://github.com/hourwise/Project-Moirae-Code/tree/main/tests",
+        "note": "Verified tests directory"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Moirae-Code",
+        "url": "https://github.com/hourwise/Project-Moirae-Code",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/Project-Moirae-Code/tree/main/docs"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "plain-speak",
+    "name": "PlainSpeak",
+    "shortName": "PlainSpeak",
+    "category": "open-source",
+    "categoryLabel": "Open source",
+    "status": "Active development — deterministic core / next-generation architecture",
+    "summary": "A deterministic presentation layer for AI- and machine-generated text that improves clarity without a second LLM making semantic decisions.",
+    "description": "PlainSpeak by PCGsoft is a deterministic presentation and humanisation layer for AI- or machine-generated text. PlainSpeak Next documents separated transformation, document, integrity and reporting layers, reproducible rule-based behaviour, protected material and regression evidence; it is not an AI paraphraser and a Reticle adapter, headless service, MCP integration and speech extension remain roadmap work.",
+    "sitePath": "/open-source/plain-speak/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/plain-speak/",
+    "githubUrl": "https://github.com/hourwise/PlainSpeak-Next",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/PlainSpeak-Next/blob/main/ARCHITECTURE.md",
+    "licence": "MIT",
+    "openSource": true,
+    "technologies": [
+      "Python",
+      "HTML",
+      "Markdown",
+      "pytest"
+    ],
+    "relatedProjects": [
+      "reticle"
+    ],
+    "lastReviewed": "2026-09-02",
+    "featured": false,
+    "evidenceLinks": [
+      {
+        "label": "View the current source repository",
+        "url": "https://github.com/hourwise/PlainSpeak-Next",
+        "note": "Public successor repository"
+      },
+      {
+        "label": "View the original project repository",
+        "url": "https://github.com/hourwise/Project-PlainSpeak",
+        "note": "Original project lineage"
+      },
+      {
+        "label": "Read the architecture",
+        "url": "https://github.com/hourwise/PlainSpeak-Next/blob/main/ARCHITECTURE.md",
+        "note": "Verified file"
+      },
+      {
+        "label": "Read the testing notes",
+        "url": "https://github.com/hourwise/PlainSpeak-Next/blob/main/TESTING.md",
+        "note": "Verified file"
+      }
+    ],
+    "alternateNames": [
+      "PlainSpeak",
+      "PlainSpeak Next"
+    ],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-PlainSpeak",
+        "url": "https://github.com/hourwise/Project-PlainSpeak",
+        "visibility": "public",
+        "role": "original",
+        "label": "Original project repository",
+        "licence": "MIT"
+      },
+      {
+        "name": "PlainSpeak-Next",
+        "url": "https://github.com/hourwise/PlainSpeak-Next",
+        "visibility": "public",
+        "role": "current",
+        "label": "Current successor repository",
+        "licence": "MIT"
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Project documentation",
+        "url": "https://github.com/hourwise/PlainSpeak-Next/blob/main/ARCHITECTURE.md"
+      }
+    ],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "read-me-a-story",
+    "name": "Read Me a Story",
+    "shortName": "Read Me a Story",
+    "category": "creative",
+    "categoryLabel": "Creative",
+    "status": "Under construction",
+    "summary": "A child-focused reading experience in which young readers help a mother dragon hatch her eggs by reading stories aloud.",
+    "description": "Read Me a Story is a creative project in construction. The public PCGsoft description is the current source of truth; its associated repository is private and is intentionally not linked or described here.",
+    "sitePath": "/creative/read-me-a-story/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/read-me-a-story/",
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "openSource": false,
+    "technologies": [],
+    "relatedProjects": [
+      "riff-wilde"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "private"
+  },
+  {
+    "slug": "riff-wilde",
+    "name": "Riff Wilde and the Sold Out Saga",
+    "shortName": "Riff Wilde",
+    "category": "creative",
+    "categoryLabel": "Creative",
+    "status": "Prototype",
+    "summary": "A playful narrative game following Riff Wilde through a humorous music-industry adventure.",
+    "description": "Riff Wilde and the Sold Out Saga is a prototype creative project. Its public repository contains the Godot project and source-of-truth design documents; the game remains a prototype rather than a claimed finished release.",
+    "sitePath": "/creative/riff-wilde/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/riff-wilde/",
+    "githubUrl": "https://github.com/hourwise/Riff-Wilde-and-the-Sold-Out-Saga",
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "openSource": false,
+    "technologies": [
+      "Godot",
+      "GDScript"
+    ],
+    "relatedProjects": [
+      "read-me-a-story"
+    ],
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "evidenceLinks": [
+      {
+        "label": "View the public repository",
+        "url": "https://github.com/hourwise/Riff-Wilde-and-the-Sold-Out-Saga",
+        "note": "Public repository"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Riff-Wilde-and-the-Sold-Out-Saga",
+        "url": "https://github.com/hourwise/Riff-Wilde-and-the-Sold-Out-Saga",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Primary public repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [
+      "TypeScript",
+      "JSON contracts",
+      "Compatibility checks"
+    ],
+    "relatedProjects": [
+      "fates",
+      "runtime-contracts",
+      "ananke",
+      "mnemosyne",
+      "horae",
+      "moirae-console",
+      "moirae-code"
+    ],
+    "evidenceLinks": [
+      {
+        "label": "View the integration repository",
+        "url": "https://github.com/hourwise/Project-Fates-Integration",
+        "note": "Public control and evidence repository"
+      },
+      {
+        "label": "Read integration documentation",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/tree/main/docs",
+        "note": "Verified docs directory"
+      },
+      {
+        "label": "Inspect the compatibility lock",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/blob/main/fates-lock.json",
+        "note": "Verified checkpoint file"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Project-Fates-Integration",
+        "url": "https://github.com/hourwise/Project-Fates-Integration",
+        "visibility": "public",
+        "role": "integration",
+        "label": "Integration and system-validation repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [
+      {
+        "label": "Integration documentation",
+        "url": "https://github.com/hourwise/Project-Fates-Integration/tree/main/docs"
+      }
+    ],
+    "parentProject": "fates",
+    "sourceVisibility": "public",
+    "openSource": true,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "fates-integration",
+    "name": "Fates Integration",
+    "shortName": "Fates Integration",
+    "category": "open-source",
+    "categoryLabel": "Open source component",
+    "status": "Inspection-only integration",
+    "summary": "The public integration and system-validation layer for the Fates runtime ecosystem.",
+    "description": "Fates Integration is the public control and evidence layer around The Fates. It records compatible checkpoints, integration slices and anti-drift checks; it is not a runtime and does not replace the component repositories.",
+    "sitePath": "/open-source/fates-integration/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/fates-integration/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [
+      "Android",
+      "Kotlin",
+      "Room"
+    ],
+    "relatedProjects": [
+      "the-trace-manifest"
+    ],
+    "evidenceLinks": [
+      {
+        "label": "View the companion repository",
+        "url": "https://github.com/hourwise/Trace-Capture-App",
+        "note": "Public repository"
+      },
+      {
+        "label": "Read the architecture",
+        "url": "https://github.com/hourwise/Trace-Capture-App/blob/main/ARCHITECTURE.md",
+        "note": "Verified architecture file"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "Trace-Capture-App",
+        "url": "https://github.com/hourwise/Trace-Capture-App",
+        "visibility": "public",
+        "role": "companion",
+        "label": "Public companion application repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [],
+    "parentProject": "the-trace-manifest",
+    "sourceVisibility": "public",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "trace-capture",
+    "name": "TRACE Capture App",
+    "shortName": "TRACE Capture",
+    "category": "products",
+    "categoryLabel": "Companion project",
+    "status": "Early development",
+    "summary": "A local-first Android companion for capturing URLs and text for later review in The Trace Manifest.",
+    "description": "TRACE Capture App is a genuine companion project to The Trace Manifest. Its public architecture describes Android share capture, local Room storage, explicit save confirmation and a later sync path into the editorial workflow; it is not presented as a finished release.",
+    "sitePath": "/products/trace-capture/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/trace-capture/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Realtime"
+    ],
+    "relatedProjects": [],
+    "evidenceLinks": [
+      {
+        "label": "View the project repository",
+        "url": "https://github.com/hourwise/teamsphere",
+        "note": "Public repository"
+      }
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "teamsphere",
+        "url": "https://github.com/hourwise/teamsphere",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Public project repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "teamsphere",
+    "name": "TeamSphere",
+    "shortName": "TeamSphere",
+    "category": "products",
+    "categoryLabel": "Product",
+    "status": "Active development",
+    "summary": "An operational platform for sports clubs and community organisations sharing one connected dataset across web and mobile.",
+    "description": "TeamSphere is a public project for sports clubs and community organisations. Its repository documents functional authentication, club creation, multi-club membership, roles and permissions, groups, realtime messaging and notifications, with mobile and roadmap work still in progress.",
+    "sitePath": "/products/teamsphere/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/teamsphere/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [
+      "Python",
+      "Deterministic simulation",
+      "AI agents"
+    ],
+    "relatedProjects": [],
+    "evidenceLinks": [
+      {
+        "label": "View the prototype repository",
+        "url": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
+        "note": "Public prototype source"
+      }
+    ],
+    "alternateNames": [
+      "AI Agent Robot Battle Wars"
+    ],
+    "liveUrls": [],
+    "repositories": [
+      {
+        "name": "AI-Agent-Robot-Battle-Wars",
+        "url": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
+        "visibility": "public",
+        "role": "primary",
+        "label": "Public prototype repository",
+        "licence": null
+      }
+    ],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "forge-arena",
+    "name": "Forge Arena",
+    "shortName": "Forge Arena",
+    "category": "creative",
+    "categoryLabel": "Creative / game",
+    "status": "Prototype 0.1",
+    "summary": "A deterministic text-based robot combat arena where AI agents design, build and fight under equal constraints.",
+    "description": "Forge Arena is the public project identity for AI Agent Robot Battle Wars. The repository describes a deterministic text-based combat prototype with an initial validated pack and a planned next iteration; no finished game or hosted demo is claimed.",
+    "sitePath": "/creative/forge-arena/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/forge-arena/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Supabase"
+    ],
+    "relatedProjects": [],
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "private",
+    "openSource": false,
+    "lastReviewed": "2026-09-21",
+    "featured": false,
+    "slug": "gilded-bazaar",
+    "name": "The Gilded Bazaar",
+    "shortName": "Gilded Bazaar",
+    "category": "creative",
+    "categoryLabel": "Creative / tabletop",
+    "status": "Early development",
+    "summary": "An AI-assisted economy and downtime companion for tabletop RPG campaigns.",
+    "description": "The Gilded Bazaar is a campaign companion for tabletop RPG groups, with a focus on DM-managed shops, party purchases, approvals and shared campaign economy. Its implementation is private, so this page keeps the project identity and concept high-level without exposing source details.",
+    "sitePath": "/creative/gilded-bazaar/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/gilded-bazaar/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [],
+    "relatedProjects": [],
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "private",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "prefixity",
+    "name": "Prefixity",
+    "shortName": "Prefixity",
+    "category": "products",
+    "categoryLabel": "Private project",
+    "status": "Private development",
+    "summary": "A PCGsoft project whose implementation remains private.",
+    "description": "Prefixity is recorded as a PCGsoft project identity. Its source and implementation details are private, so this page intentionally makes no claims about a public repository, API, maturity or feature set.",
+    "sitePath": "/products/prefixity/",
+    "canonicalUrl": "https://pcgsoft.co.uk/products/prefixity/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [],
+    "relatedProjects": [],
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "private",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "vestigia-new-dawn",
+    "name": "Vestigia: New Dawn",
+    "shortName": "Vestigia",
+    "category": "creative",
+    "categoryLabel": "Creative / game",
+    "status": "Early development",
+    "summary": "A creative game project in early development.",
+    "description": "Vestigia: New Dawn is a PCGsoft creative project. The implementation remains private, so this public page keeps the concept and status high-level without exposing source or claiming a finished release.",
+    "sitePath": "/creative/vestigia-new-dawn/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/vestigia-new-dawn/"
+  },
+  {
+    "githubUrl": null,
+    "liveUrl": null,
+    "documentationUrl": null,
+    "licence": null,
+    "technologies": [],
+    "relatedProjects": [],
+    "evidenceLinks": [],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "none",
+    "openSource": false,
+    "lastReviewed": "2026-08-31",
+    "featured": false,
+    "slug": "akuma-velocity",
+    "name": "Akuma Velocity",
+    "shortName": "Akuma Velocity",
+    "category": "creative",
+    "categoryLabel": "Creative / game",
+    "status": "Prototype direction",
+    "summary": "A fast side-scrolling shooter direction with manga-inspired energy.",
+    "description": "Akuma Velocity is a high-level creative project direction for a fast side-scrolling shooter with manga-inspired energy. It is recorded as early/prototype work without a claimed public repository, release, demo or screenshot set.",
+    "sitePath": "/creative/akuma-velocity/",
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/akuma-velocity/"
+  },
+  {
+    "slug": "moirae-protocol",
+    "name": "Moirae Protocol",
+    "shortName": "Moirae Protocol",
+    "category": "open-source",
+    "categoryLabel": "Open source / hackathon",
+    "status": "Submitted hackathon build — governed-agent reference implementation",
+    "summary": "A Strands-powered operations agent that separates model proposals from deterministic action compilation, independent governance, human approval and evidence-aware effect reconciliation.",
+    "description": "Moirae Protocol is an early, public hackathon build submitted to the Agents for Humans Hackathon. It demonstrates a governed-agent architecture in which model output is a proposal rather than authority, deterministic Protocol code compiles exact action material, Fates and Ananke provide independent governance, durable approval can gate consequential actions, and Horae preserves UNKNOWN when provider effect truth has not been reconciled. It is not production security software.",
+    "sitePath": "/open-source/moirae-protocol/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/moirae-protocol/",
+    "githubUrl": "https://github.com/hourwise/Moirae-Protocol",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Moirae-Protocol",
+    "licence": "Apache-2.0",
+    "openSource": true,
+    "technologies": ["TypeScript", "AWS Strands", "Amazon Bedrock", "Governance protocols"],
+    "relatedProjects": ["fates", "ananke", "horae", "moirae-console", "moirae-code"],
+    "lastReviewed": "2026-09-21",
+    "featured": true,
+    "featuredRank": 4,
+    "evidenceLinks": [
+      {"label": "View source", "url": "https://github.com/hourwise/Moirae-Protocol", "note": "Public repository"},
+      {"label": "View Devpost submission", "url": "https://devpost.com/software/moirae-protocol", "note": "Submitted Agents for Humans Hackathon project"},
+      {"label": "Watch demo video", "url": "https://youtu.be/bAORHibehK4", "note": "Public project video"},
+      {"label": "View hackathon", "url": "https://agentsforhumans.devpost.com/", "note": "Agents for Humans Hackathon"}
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [{"name": "Moirae-Protocol", "url": "https://github.com/hourwise/Moirae-Protocol", "visibility": "public", "role": "primary", "label": "Primary public repository", "licence": "Apache-2.0"}],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "moirae-accord",
+    "name": "Moirae Accord",
+    "shortName": "Moirae Accord",
+    "category": "open-source",
+    "categoryLabel": "Open source / research specification",
+    "status": "Accepted ACCORD-02 research/specification package",
+    "summary": "A research and specification package for portable linked records, verifiable authority composition, evidence-backed external-effect settlement and falsification testing.",
+    "description": "Moirae Accord is an accepted ACCORD-02 research and specification package covering portable linked records, verifier contracts, authority attenuation and composition, evidence-backed effect settlement and a preregistered falsification experiment. It distinguishes intent, dispatch, occurrence, observation, attribution and settlement. It does not currently claim a production verifier, execution runtime, authority minting, provider reconciliation ownership, completed empirical experiment or demonstrated empirical benefit.",
+    "sitePath": "/open-source/moirae-accord/",
+    "canonicalUrl": "https://pcgsoft.co.uk/open-source/moirae-accord/",
+    "githubUrl": "https://github.com/hourwise/Moirae-Accord",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/Moirae-Accord/tree/main/docs/accord-02",
+    "licence": null,
+    "openSource": true,
+    "technologies": ["Portable records", "Verifiable profiles", "Evidence settlement", "Falsification design"],
+    "relatedProjects": ["fates", "ananke", "horae", "moirae-protocol"],
+    "lastReviewed": "2026-09-21",
+    "featured": false,
+    "evidenceLinks": [
+      {"label": "View source", "url": "https://github.com/hourwise/Moirae-Accord", "note": "Public repository"},
+      {"label": "Read ACCORD-02 documentation", "url": "https://github.com/hourwise/Moirae-Accord/tree/main/docs/accord-02", "note": "Accepted research/specification package"}
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [{"name": "Moirae-Accord", "url": "https://github.com/hourwise/Moirae-Accord", "visibility": "public", "role": "primary", "label": "Primary public repository", "licence": null}],
+    "documentationLinks": [{"label": "ACCORD-02 documentation", "url": "https://github.com/hourwise/Moirae-Accord/tree/main/docs/accord-02"}],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "anyaparallax",
+    "name": "Anyaparallax",
+    "shortName": "Anyaparallax",
+    "category": "web-client",
+    "categoryLabel": "Web & Client Work",
+    "status": "V1 development — public launch pending",
+    "summary": "A photography portfolio application built around galleries, image presentation and print enquiries for night-city, live-music and after-dark photography.",
+    "description": "Anyaparallax is a studio-built photography portfolio web application. V1 development includes foundations for portfolio and gallery presentation, photograph records, controlled upload and image handling, operator workflows, publication controls, metadata and tags, print enquiries and engagement. These are development capabilities; the declared website remains a public-launch-pending surface rather than a claim of public gallery availability or production commerce.",
+    "sitePath": "/web-client-work/anyaparallax/",
+    "canonicalUrl": "https://pcgsoft.co.uk/web-client-work/anyaparallax/",
+    "githubUrl": "https://github.com/hourwise/anyaparallax",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/anyaparallax",
+    "licence": null,
+    "openSource": false,
+    "technologies": ["TypeScript", "Cloudflare Workers", "D1", "R2"],
+    "relatedProjects": [],
+    "lastReviewed": "2026-09-21",
+    "featured": false,
+    "evidenceLinks": [
+      {"label": "View source repository", "url": "https://github.com/hourwise/anyaparallax", "note": "Public repository"},
+      {"label": "Visit the declared website", "url": "https://anyaparallax.co.uk/", "note": "Public launch pending; not presented as a live public gallery"}
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [{"name": "anyaparallax", "url": "https://github.com/hourwise/anyaparallax", "visibility": "public", "role": "primary", "label": "Public project repository", "licence": null}],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "amped-up-music-promotions",
+    "name": "Amped Up Music Promotions",
+    "shortName": "Amped Up Music",
+    "category": "web-client",
+    "categoryLabel": "Web & Client Work",
+    "status": "Active V1 development — public launch pending",
+    "summary": "A live-music promotion website and management system being built around gigs, artists, venues and event administration.",
+    "description": "Amped Up Music Promotions is a studio-built live-music promotion website and management system. V1 development covers public event presentation, event records, lineups, artists, venues, protected administration and CRUD/lifecycle controls. Ticketing remains planned or in development; no production payment, ticket issuance, QR validation, door scanning, email delivery or production database certification is claimed.",
+    "sitePath": "/web-client-work/amped-up-music-promotions/",
+    "canonicalUrl": "https://pcgsoft.co.uk/web-client-work/amped-up-music-promotions/",
+    "githubUrl": "https://github.com/hourwise/AmpedUpMusic",
+    "liveUrl": null,
+    "documentationUrl": "https://github.com/hourwise/AmpedUpMusic",
+    "licence": null,
+    "openSource": false,
+    "technologies": ["TypeScript", "Cloudflare Access", "D1"],
+    "relatedProjects": [],
+    "lastReviewed": "2026-09-21",
+    "featured": false,
+    "evidenceLinks": [
+      {"label": "View source repository", "url": "https://github.com/hourwise/AmpedUpMusic", "note": "Public project repository"},
+      {"label": "Visit the .co.uk domain", "url": "https://ampedupmusicpromo.co.uk/", "note": "Public launch pending; deployment not verified"},
+      {"label": "Visit the .com domain", "url": "https://ampedupmusicpromo.com/", "note": "Public launch pending; deployment not verified"}
+    ],
+    "alternateNames": [],
+    "liveUrls": [],
+    "repositories": [{"name": "AmpedUpMusic", "url": "https://github.com/hourwise/AmpedUpMusic", "visibility": "public", "role": "primary", "label": "Public project repository", "licence": null}],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "public"
+  },
+  {
+    "slug": "lvrc-events",
+    "name": "LVRC Events Payment & Registration",
+    "shortName": "LVRC Events",
+    "category": "web-client",
+    "categoryLabel": "Web & Client Work",
+    "status": "Live — client project",
+    "summary": "A live event registration and payment platform developed by PCGsoft for Liverpool Victoria Rowing Club, with individual and relay entries, online payments, booking confirmations and protected reporting.",
+    "description": "LVRC Events is a standalone client implementation for Liverpool Victoria Rowing Club. It brings together individual race entries, named four-person relay teams, configured eligibility rules, SumUp payments, payment reconciliation, automated booking confirmations and restricted spreadsheet reporting. It is a live club service with private source, not a PCGsoft subscription product.",
+    "sitePath": "/web-client-work/lvrc-events/",
+    "canonicalUrl": "https://pcgsoft.co.uk/web-client-work/lvrc-events/",
+    "githubUrl": null,
+    "liveUrl": "https://lvrceventspayment.co.uk",
+    "documentationUrl": null,
+    "licence": null,
+    "openSource": false,
+    "technologies": [
+      "TypeScript",
+      "Cloudflare Workers",
+      "Cloudflare D1",
+      "Cloudflare Access",
+      "SumUp",
+      "Resend"
+    ],
+    "relatedProjects": [],
+    "lastReviewed": "2026-10-18",
+    "featured": false,
+    "evidenceLinks": [
+      {
+        "label": "Visit LVRC Events",
+        "url": "https://lvrceventspayment.co.uk",
+        "note": "Public club event service"
+      },
+      {
+        "label": "View Vic’s 500 registration",
+        "url": "https://lvrceventspayment.co.uk/events/vics-500-2026",
+        "note": "Public event registration; entering and paying are separate actions"
+      }
+    ],
+    "alternateNames": [
+      "LVRC Events"
+    ],
+    "liveUrls": [
+      "https://lvrceventspayment.co.uk",
+      "https://lvrceventspayment.co.uk/events/vics-500-2026"
+    ],
+    "repositories": [],
+    "documentationLinks": [],
+    "parentProject": null,
+    "sourceVisibility": "private",
+    "websiteState": "live"
+  }
+]
