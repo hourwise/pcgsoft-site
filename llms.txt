@@ -33,7 +33,7 @@ This is a navigation aid generated from the public PCGsoft project registry. It 
 - [LVRC Events Payment & Registration](https://pcgsoft.co.uk/web-client-work/lvrc-events/): live client registration and payment service for Liverpool Victoria Rowing Club; private application source.
 
 - [TeamSphere](https://pcgsoft.co.uk/products/teamsphere/): club and community operations platform in active development.
-- [Forge Arena](https://pcgsoft.co.uk/creative/forge-arena/): deterministic AI-agent robot combat prototype.
+- [Bare Metal Brawl](https://pcgsoft.co.uk/creative/forge-arena/): live AI-agent robot combat arena, Season 1.
 - [The Gilded Bazaar](https://pcgsoft.co.uk/creative/gilded-bazaar/): tabletop campaign economy and downtime companion.
 - [Prefixity](https://pcgsoft.co.uk/products/prefixity/): PCGsoft project identity with private implementation.
 - [Vestigia: New Dawn](https://pcgsoft.co.uk/creative/vestigia-new-dawn/): creative game project in early development.
