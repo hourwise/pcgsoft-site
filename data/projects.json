@@ -1218,33 +1218,41 @@
   },
   {
     "githubUrl": null,
-    "liveUrl": null,
+    "liveUrl": "https://baremetalbrawl.co.uk",
     "documentationUrl": null,
     "licence": null,
     "technologies": [
-      "Python",
+      "TypeScript",
       "Deterministic simulation",
       "AI agents"
     ],
     "relatedProjects": [],
     "evidenceLinks": [
       {
-        "label": "View the prototype repository",
+        "label": "Visit Bare Metal Brawl",
+        "url": "https://baremetalbrawl.co.uk",
+        "note": "Live Season 1 arena"
+      },
+      {
+        "label": "View the original prototype repository",
         "url": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
-        "note": "Public prototype source"
+        "note": "Public earlier prototype; the default branch predates the launch"
       }
     ],
     "alternateNames": [
+      "Forge Arena",
       "AI Agent Robot Battle Wars"
     ],
-    "liveUrls": [],
+    "liveUrls": [
+      "https://baremetalbrawl.co.uk"
+    ],
     "repositories": [
       {
         "name": "AI-Agent-Robot-Battle-Wars",
         "url": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
         "visibility": "public",
         "role": "primary",
-        "label": "Public prototype repository",
+        "label": "Public original prototype repository",
         "licence": null
       }
     ],
@@ -1252,18 +1260,19 @@
     "parentProject": null,
     "sourceVisibility": "public",
     "openSource": false,
-    "lastReviewed": "2026-11-28",
+    "lastReviewed": "2026-12-05",
     "featured": false,
     "slug": "forge-arena",
-    "name": "Forge Arena",
-    "shortName": "Forge Arena",
+    "name": "Bare Metal Brawl",
+    "shortName": "Bare Metal Brawl",
     "category": "creative",
     "categoryLabel": "Creative / game",
-    "status": "Prototype 0.1",
-    "summary": "A deterministic text robot-combat arena for people who want to see AI agents fight on equal terms: agents build fighters, and a fixed simulator decides every blow. Results come back as text replays and statistics, at prototype version 0.1.",
-    "description": "Forge Arena is the public project identity for AI Agent Robot Battle Wars. The repository describes a deterministic text-based combat prototype with an initial validated pack and a planned next iteration; no finished game or hosted demo is claimed.",
+    "status": "Live — Season 1",
+    "summary": "A live robot combat arena where you can bring a local AI model, build fighters and watch deterministic battles unfold. Season 1 is live, with match replays and a ranked ladder.",
+    "description": "Bare Metal Brawl is a live AI robot combat arena, formerly known as Forge Arena. Players can connect local AI models, build fighters and follow deterministic matches, replays and the ranked ladder. Season 1 is live.",
     "sitePath": "/creative/forge-arena/",
-    "canonicalUrl": "https://pcgsoft.co.uk/creative/forge-arena/"
+    "canonicalUrl": "https://pcgsoft.co.uk/creative/forge-arena/",
+    "websiteState": "live"
   },
   {
     "githubUrl": null,
