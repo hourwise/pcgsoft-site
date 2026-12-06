@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 2,
+  "owner": "hourwise",
+  "source": "github-public-api",
+  "repositories": [
+    {
+      "id": 1312827206,
+      "name": "AI-Agent-Robot-Battle-Wars",
+      "url": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "21a7a8a22790cb813672147bf3588b96445bb5b6",
+        "date": "2026-12-05T23:24:24Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1378424960,
+      "name": "AmpedUpMusic",
+      "url": "https://github.com/hourwise/AmpedUpMusic",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": null,
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "592eb15d59e0cbeaa4a4666649056f2b48713aa2",
+        "date": "2026-11-28T20:35:54Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1377517915,
+      "name": "anyaparallax",
+      "url": "https://github.com/hourwise/anyaparallax",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "60a1e9e87ac65fa3e4070d3a1548900d7f984bab",
+        "date": "2026-11-28T20:35:56Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1368881069,
+      "name": "Moirae-Accord",
+      "url": "https://github.com/hourwise/Moirae-Accord",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": null,
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "13908faaef7782472cb21b4927a538ec4069496f",
+        "date": "2026-11-28T20:35:58Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1346650191,
+      "name": "Moirae-Console",
+      "url": "https://github.com/hourwise/Moirae-Console",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": "Apache-2.0",
+      "latestDefaultBranchCommit": {
+        "sha": "77c4c4acc34882686bb26ab4986cd243bc2f8e90",
+        "date": "2026-11-28T20:35:59Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1356380109,
+      "name": "Moirae-Protocol",
+      "url": "https://github.com/hourwise/Moirae-Protocol",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": "Apache-2.0",
+      "latestDefaultBranchCommit": {
+        "sha": "b8c033d8df8573140a0f0a8d757a6958061e6d3f",
+        "date": "2026-11-28T20:36:01Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1465602085,
+      "name": "panoptes",
+      "url": "https://github.com/hourwise/panoptes",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": "Local AI workstation control centre: hardware and inference telemetry, engine profile switching with rollback, agent job history and an experiment lab. MIT.",
+      "homepage": null,
+      "primaryLanguage": "Python",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "589ac42fa14112d51f8019c28474f87a9f7a65b1",
+        "date": "2026-11-20T15:38:03Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1292230499,
+      "name": "pcgsoft-site",
+      "url": "https://github.com/hourwise/pcgsoft-site",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": "Static homepage for pcgsoft",
+      "homepage": null,
+      "primaryLanguage": "HTML",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "6d485ab4f8134dda982393ff3f0e33486ee72f66",
+        "date": "2026-12-05T23:23:55Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1350688867,
+      "name": "PlainSpeak-Next",
+      "url": "https://github.com/hourwise/PlainSpeak-Next",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "Python",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "571aaf00d071cbd3c093e47605082c17ee278d5c",
+        "date": "2026-11-28T20:36:03Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1326511219,
+      "name": "Prefixity",
+      "url": "https://github.com/hourwise/Prefixity",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "Rust",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "6a35529ddd438412c6652b67417c8571522c3950",
+        "date": "2026-10-04T16:11:52Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1294277823,
+      "name": "Project-Adrasteia",
+      "url": "https://github.com/hourwise/Project-Adrasteia",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "2f163090d33e0b992f21cb3549fb7357f2b9108c",
+        "date": "2026-11-28T20:36:05Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1291488908,
+      "name": "Project-Ananke",
+      "url": "https://github.com/hourwise/Project-Ananke",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "a1caf0ea12160138391b1c37a60cf34a5d4cece4",
+        "date": "2026-11-28T20:36:07Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1305598208,
+      "name": "Project-Fates-Integration",
+      "url": "https://github.com/hourwise/Project-Fates-Integration",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "JavaScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "b4ae41185bafa6b6dd80ff7e41b1de7a2915873f",
+        "date": "2026-08-26T11:58:57Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1296109185,
+      "name": "Project-Horae",
+      "url": "https://github.com/hourwise/Project-Horae",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "f61ae1ec043bd961a6f4d195fc9a8626b980026f",
+        "date": "2026-11-28T20:36:08Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1294219565,
+      "name": "Project-Mnemosyne",
+      "url": "https://github.com/hourwise/Project-Mnemosyne",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "94f5d456fda9cd28c3f251a508658b20eb5f535a",
+        "date": "2026-11-28T20:36:10Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1297443644,
+      "name": "Project-Moirae-Code",
+      "url": "https://github.com/hourwise/Project-Moirae-Code",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "fe66955d89e79b42ec9043872e694723eca94cf9",
+        "date": "2026-11-28T20:36:12Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1304965293,
+      "name": "Project-PlainSpeak",
+      "url": "https://github.com/hourwise/Project-PlainSpeak",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "Python",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "74ecd51b3ff85af75cd6096524213e19e5d006b8",
+        "date": "2026-08-11T16:47:51Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1298204546,
+      "name": "Relief",
+      "url": "https://github.com/hourwise/Relief",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": "MIT",
+      "latestDefaultBranchCommit": {
+        "sha": "3014ee8ab720ee7877eadac95bf8fbaf003a2ee3",
+        "date": "2026-11-28T10:51:12Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1326658292,
+      "name": "Relief-WebApp",
+      "url": "https://github.com/hourwise/Relief-WebApp",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "62d3925874d0c9809fe731e17f8466232517c930",
+        "date": "2026-11-28T22:15:45Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1285103440,
+      "name": "Reticle-systems",
+      "url": "https://github.com/hourwise/Reticle-systems",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": "https://reticle-systems.vercel.app",
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "07cb05e5e1e31d09ee019047c7179c727f168d1f",
+        "date": "2026-11-28T20:36:13Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1286115886,
+      "name": "Riff-Wilde-and-the-Sold-Out-Saga",
+      "url": "https://github.com/hourwise/Riff-Wilde-and-the-Sold-Out-Saga",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "GDScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "2a63e5bc9ba8b9e9f9a2e8d5f59572664d76e977",
+        "date": "2026-11-28T10:51:18Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1330772267,
+      "name": "teamsphere",
+      "url": "https://github.com/hourwise/teamsphere",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "6f65c375255a04729a19dca89d70522d4db7cb84",
+        "date": "2026-11-28T20:36:15Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1298340079,
+      "name": "The-Trace-Manifest",
+      "url": "https://github.com/hourwise/The-Trace-Manifest",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "5da14aae5048a2edced98350dd7eacf1ace9f954",
+        "date": "2026-11-28T20:36:17Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1312898241,
+      "name": "Trace-Capture-App",
+      "url": "https://github.com/hourwise/Trace-Capture-App",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "Kotlin",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "306c132ddc076b87dfbffde4d779512ba06ffb81",
+        "date": "2026-08-06T18:40:40Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    },
+    {
+      "id": 1336755899,
+      "name": "Whilom",
+      "url": "https://github.com/hourwise/Whilom",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "archived": false,
+      "description": null,
+      "homepage": null,
+      "primaryLanguage": "TypeScript",
+      "licence": null,
+      "latestDefaultBranchCommit": {
+        "sha": "2a6e14fe2028490e11d451771e814c1688447308",
+        "date": "2026-11-28T20:36:19Z"
+      },
+      "defaultBranchState": "RESOLVED",
+      "latestRelease": null
+    }
+  ],
+  "manifestSources": [
+    {
+      "repository": "AI-Agent-Robot-Battle-Wars",
+      "repositoryUrl": "https://github.com/hourwise/AI-Agent-Robot-Battle-Wars",
+      "repositoryId": 1312827206,
+      "commitSha": "21a7a8a22790cb813672147bf3588b96445bb5b6",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "aebab15e5908b93a1ce7f1ae233c2be1b03eecc9",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "AmpedUpMusic",
+      "repositoryUrl": "https://github.com/hourwise/AmpedUpMusic",
+      "repositoryId": 1378424960,
+      "commitSha": "592eb15d59e0cbeaa4a4666649056f2b48713aa2",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "101af2d5bcbceaaa29247697a186cae90b1539c1",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "anyaparallax",
+      "repositoryUrl": "https://github.com/hourwise/anyaparallax",
+      "repositoryId": 1377517915,
+      "commitSha": "60a1e9e87ac65fa3e4070d3a1548900d7f984bab",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "d53c3a0498f909ce70d6675f891226cccce41cf6",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Moirae-Accord",
+      "repositoryUrl": "https://github.com/hourwise/Moirae-Accord",
+      "repositoryId": 1368881069,
+      "commitSha": "13908faaef7782472cb21b4927a538ec4069496f",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "86f434daca69038d9b4b64b7aa591ca62326448e",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Moirae-Console",
+      "repositoryUrl": "https://github.com/hourwise/Moirae-Console",
+      "repositoryId": 1346650191,
+      "commitSha": "77c4c4acc34882686bb26ab4986cd243bc2f8e90",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "797fb98db9ec2b9858fed3e616289002b471ef8f",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Moirae-Protocol",
+      "repositoryUrl": "https://github.com/hourwise/Moirae-Protocol",
+      "repositoryId": 1356380109,
+      "commitSha": "b8c033d8df8573140a0f0a8d757a6958061e6d3f",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "ba3bff852a894041267aeaf262693df23e589164",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "panoptes",
+      "repositoryUrl": "https://github.com/hourwise/panoptes",
+      "repositoryId": 1465602085,
+      "commitSha": "589ac42fa14112d51f8019c28474f87a9f7a65b1",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "5615dd49cf2baae752db80b27ebc9fa4445c31fe",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "pcgsoft-site",
+      "repositoryUrl": "https://github.com/hourwise/pcgsoft-site",
+      "repositoryId": 1292230499,
+      "commitSha": "6d485ab4f8134dda982393ff3f0e33486ee72f66",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "PlainSpeak-Next",
+      "repositoryUrl": "https://github.com/hourwise/PlainSpeak-Next",
+      "repositoryId": 1350688867,
+      "commitSha": "571aaf00d071cbd3c093e47605082c17ee278d5c",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "9fd03cbee095e19e296823436de6966ad8cb273c",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Prefixity",
+      "repositoryUrl": "https://github.com/hourwise/Prefixity",
+      "repositoryId": 1326511219,
+      "commitSha": "6a35529ddd438412c6652b67417c8571522c3950",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "Project-Adrasteia",
+      "repositoryUrl": "https://github.com/hourwise/Project-Adrasteia",
+      "repositoryId": 1294277823,
+      "commitSha": "2f163090d33e0b992f21cb3549fb7357f2b9108c",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "b2566cf64028cc3aed25cbce39dd171e45e012c4",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Project-Ananke",
+      "repositoryUrl": "https://github.com/hourwise/Project-Ananke",
+      "repositoryId": 1291488908,
+      "commitSha": "a1caf0ea12160138391b1c37a60cf34a5d4cece4",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "a0b04f122c24c048cf0acf78bc9ad1d116b15843",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Project-Fates-Integration",
+      "repositoryUrl": "https://github.com/hourwise/Project-Fates-Integration",
+      "repositoryId": 1305598208,
+      "commitSha": "b4ae41185bafa6b6dd80ff7e41b1de7a2915873f",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "Project-Horae",
+      "repositoryUrl": "https://github.com/hourwise/Project-Horae",
+      "repositoryId": 1296109185,
+      "commitSha": "f61ae1ec043bd961a6f4d195fc9a8626b980026f",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "f75e998e578ed173ecbf70ab48c963c54e5ebe5f",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Project-Mnemosyne",
+      "repositoryUrl": "https://github.com/hourwise/Project-Mnemosyne",
+      "repositoryId": 1294219565,
+      "commitSha": "94f5d456fda9cd28c3f251a508658b20eb5f535a",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "4b0d8ad1143ff9659b97d66957e91bbec9a63b44",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Project-Moirae-Code",
+      "repositoryUrl": "https://github.com/hourwise/Project-Moirae-Code",
+      "repositoryId": 1297443644,
+      "commitSha": "fe66955d89e79b42ec9043872e694723eca94cf9",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "ed09a141da61a32fca75b702c6c0ac420d23485c",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Project-PlainSpeak",
+      "repositoryUrl": "https://github.com/hourwise/Project-PlainSpeak",
+      "repositoryId": 1304965293,
+      "commitSha": "74ecd51b3ff85af75cd6096524213e19e5d006b8",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "Relief",
+      "repositoryUrl": "https://github.com/hourwise/Relief",
+      "repositoryId": 1298204546,
+      "commitSha": "3014ee8ab720ee7877eadac95bf8fbaf003a2ee3",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "1973356f90e4b5f3eda30ab351958df734e3fefd",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Relief-WebApp",
+      "repositoryUrl": "https://github.com/hourwise/Relief-WebApp",
+      "repositoryId": 1326658292,
+      "commitSha": "62d3925874d0c9809fe731e17f8466232517c930",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "Reticle-systems",
+      "repositoryUrl": "https://github.com/hourwise/Reticle-systems",
+      "repositoryId": 1285103440,
+      "commitSha": "07cb05e5e1e31d09ee019047c7179c727f168d1f",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "b8350e9a753d0bf87fd6f6f99051043cb7cc3754",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Riff-Wilde-and-the-Sold-Out-Saga",
+      "repositoryUrl": "https://github.com/hourwise/Riff-Wilde-and-the-Sold-Out-Saga",
+      "repositoryId": 1286115886,
+      "commitSha": "2a63e5bc9ba8b9e9f9a2e8d5f59572664d76e977",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "3ccaabb3ce6abec5263361949e97de7bc5701869",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "teamsphere",
+      "repositoryUrl": "https://github.com/hourwise/teamsphere",
+      "repositoryId": 1330772267,
+      "commitSha": "6f65c375255a04729a19dca89d70522d4db7cb84",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "45f5cbf888f44e6bddb3660aa90e3000201765fa",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "The-Trace-Manifest",
+      "repositoryUrl": "https://github.com/hourwise/The-Trace-Manifest",
+      "repositoryId": 1298340079,
+      "commitSha": "5da14aae5048a2edced98350dd7eacf1ace9f954",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "29da5483a5bc891599698c43cb47db877ac17b5b",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    },
+    {
+      "repository": "Trace-Capture-App",
+      "repositoryUrl": "https://github.com/hourwise/Trace-Capture-App",
+      "repositoryId": 1312898241,
+      "commitSha": "306c132ddc076b87dfbffde4d779512ba06ffb81",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": null,
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "NO_MANIFEST",
+      "integrity": null
+    },
+    {
+      "repository": "Whilom",
+      "repositoryUrl": "https://github.com/hourwise/Whilom",
+      "repositoryId": 1336755899,
+      "commitSha": "2a6e14fe2028490e11d451771e814c1688447308",
+      "path": ".pcgsoft/project.yml",
+      "blobSha": "0c28141ea3b453d424746c7f6aaa7bb6dae98be4",
+      "ref": "default-branch-head",
+      "sourceKind": "github-api",
+      "state": "MANIFEST_FOUND",
+      "integrity": "VERIFIED"
+    }
+  ]
+}
