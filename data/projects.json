@@ -329,13 +329,13 @@
     "shortName": "TRACE",
     "category": "products",
     "categoryLabel": "Product",
-    "status": "Live public site — controlled rollout",
-    "summary": "An AI news and analysis site that tracks what changed in AI, how credible the claims are and what is worth using, with sources behind every item. It is live, with some features still in a controlled rollout.",
-    "description": "The Trace Manifest is an evidence-governed AI intelligence platform. Its public evidence and knowledge surface is live, while governed editorial capabilities, Ask/AI features, provider configuration and activation controls remain subject to review and controlled rollout.",
+    "status": "Live public site",
+    "summary": "An AI news and reference site that tracks what changed in AI, how credible the claims are and what is worth using, with sources behind every item. It includes a searchable technical library, hardware and model guides, and a question desk that answers from its own evidence.",
+    "description": "The Trace Manifest is an evidence-led AI news and reference site. Stories are collected automatically and published after a person approves them. A searchable technical library covers releases, security advisories and papers, and Ask TRACE answers questions from the site's own published evidence.",
     "sitePath": "/products/the-trace-manifest/",
     "canonicalUrl": "https://pcgsoft.co.uk/products/the-trace-manifest/",
     "githubUrl": "https://github.com/hourwise/The-Trace-Manifest",
-    "liveUrl": "https://www.thetracemanifest.com",
+    "liveUrl": "https://thetracemanifest.com",
     "documentationUrl": "https://github.com/hourwise/The-Trace-Manifest/tree/main/docs",
     "licence": null,
     "openSource": true,
@@ -353,13 +353,13 @@
       "horae",
       "trace-capture"
     ],
-    "lastReviewed": "2026-11-28",
+    "lastReviewed": "2026-12-25",
     "featured": true,
     "featuredRank": 1,
     "evidenceLinks": [
       {
         "label": "Visit the live platform",
-        "url": "https://www.thetracemanifest.com",
+        "url": "https://thetracemanifest.com",
         "note": "Public product surface"
       },
       {
@@ -375,7 +375,7 @@
     ],
     "alternateNames": [],
     "liveUrls": [
-      "https://www.thetracemanifest.com"
+      "https://thetracemanifest.com"
     ],
     "repositories": [
       {

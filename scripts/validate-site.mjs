@@ -125,7 +125,7 @@ if (!/^User-agent: \*\s*$/m.test(robots) || !/^Allow: \/\s*$/m.test(robots)) fai
 if (!robots.includes("https://pcgsoft.co.uk/sitemap.xml")) fail("robots.txt must point to sitemap.xml");
 
 const llms = read("llms.txt");
-if (!/The Trace Manifest[^\n]*controlled rollout/i.test(llms)) fail("llms.txt must record The Trace Manifest controlled-rollout state");
+if (!/The Trace Manifest[^\n]*live AI news and reference site/i.test(llms)) fail("llms.txt must describe The Trace Manifest as a live AI news and reference site");
 const reconciliationGenerator = read("scripts/generate-reconciliation-pages.mjs");
 const gildedGeneratorBlock = reconciliationGenerator.match(/slug: "gilded-bazaar"[\s\S]*?relatedCopy:/i)?.[0] || "";
 if (/public repository describes|React Native and Expo|Supabase/i.test(gildedGeneratorBlock)) fail("Gilded Bazaar reconciliation source contains stale public-repository wording");

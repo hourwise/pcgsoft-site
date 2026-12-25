@@ -23,7 +23,7 @@ This is a navigation aid generated from the public PCGsoft project registry. It 
 - [Moirae Protocol](https://pcgsoft.co.uk/open-source/moirae-protocol/): completed Agents for Humans hackathon build — a reference implementation of an agent with independent checks, showing governed-agent proposals, deterministic action compilation, human approval and evidence-aware reconciliation.
 - [Moirae Accord](https://pcgsoft.co.uk/open-source/moirae-accord/): accepted ACCORD-02 research and specification package for portable records, authority composition, effect settlement and falsification testing; not a production runtime.
 - [Fates Integration](https://pcgsoft.co.uk/open-source/fates-integration/): public integration and system-validation layer for the Fates ecosystem.
-- [The Trace Manifest](https://pcgsoft.co.uk/products/the-trace-manifest/): live public evidence-linked AI intelligence surface under controlled rollout; Ask/AI, editorial, provider and activation capabilities remain gated.
+- [The Trace Manifest](https://pcgsoft.co.uk/products/the-trace-manifest/): live AI news and reference site with evidence-graded stories, a searchable technical library, and Ask TRACE for questions answered from its own evidence.
 - [TRACE Capture App](https://pcgsoft.co.uk/products/trace-capture/): local-first capture companion for The Trace Manifest.
 - [Reticle Systems](https://pcgsoft.co.uk/products/reticle/): deterministic software project planning core; reticlesystems.co.uk is coming soon.
 - [PlainSpeak](https://pcgsoft.co.uk/open-source/plain-speak/): deterministic presentation layer for AI- and machine-generated text; version 1.1.0 released on GitHub and PyPI.
